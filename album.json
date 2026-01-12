@@ -1,0 +1,10 @@
+{
+  "_id": "ObjectId",
+  "title": "string",
+  "artistId": "ObjectId",
+  "songs": ["ObjectId"],
+  "releaseDate": "Date",
+  "coverImage": "string",
+  "createdAt": "Date",
+  "updatedAt": "Date"
+}
